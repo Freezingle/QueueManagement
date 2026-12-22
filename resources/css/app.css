@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "../../vendor/yungifez/april-ui/resources/css/april.css";
+
+@source "../views/**/*.blade.php";
+@source "../js/**/*.js";

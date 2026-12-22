@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="csrf-token" content="{{ csrf_token() }}">
+
+        <title>{{ config('app.name', 'Queue Management') }}</title>
+
+        @vite(['resources/css/app.css', 'resources/js/app.js'])
+    </head>
+    <body class="min-h-screen bg-background font-sans text-foreground antialiased">
+        <div class="flex min-h-screen flex-col items-center justify-center px-4 py-10 sm:px-6">
+            <a href="/" class="mb-6 flex flex-col items-center gap-2 text-center">
+                <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-lg font-bold text-primary-foreground">
+                    Q
+                </span>
+                <span class="text-lg font-semibold tracking-tight">Queue Management</span>
+            </a>
+
+            <div class="w-full max-w-md">
+                {{ $slot }}
+            </div>
+        </div>
+    </body>
+</html>
